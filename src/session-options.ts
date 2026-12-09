@@ -1,5 +1,6 @@
 import { SessionOptions } from "iron-session";
 
+import { isSecureCookie } from "./lib/secure-cookie";
 import { Utils } from "./lib/utils";
 
 export const sessionOptions: SessionOptions = {
@@ -9,7 +10,7 @@ export const sessionOptions: SessionOptions = {
     httpOnly: true,
     sameSite: "lax",
     path: "/",
-    secure: process.env.NODE_ENV === "production",
+    secure: isSecureCookie(),
     // Long enough to stay signed in comfortably, short enough that a stolen cookie
     // does not remain valid for a quarter of a year. The session is refreshed on
     // each write, so active users are unaffected.
