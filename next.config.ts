@@ -232,7 +232,6 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
-  output: "standalone",
   turbopack: {},
   allowedDevOrigins: ["localhost"],
   async headers() {

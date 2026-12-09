@@ -45,7 +45,7 @@ Authenticated means access token, refresh token, **and** user are all present. R
 | Area | Choice |
 |------|--------|
 | Runtime / package manager | Node.js + Yarn |
-| Framework | Next.js 16 (App Router), standalone output |
+| Framework | Next.js 16 (App Router) |
 | UI | React 19, HeroUI v3, Tailwind CSS v4 |
 | Data | Axios, TanStack React Query, Zustand + immer |
 | Forms | Formik + Yup |
@@ -89,7 +89,7 @@ Open http://localhost:3001 in your browser.
 ```bash
 yarn dev         # Next.js dev server on port 3001
 yarn build       # next build --webpack
-yarn start       # standalone server on port 3001
+yarn start       # next start on port 3001
 yarn lint
 yarn test        # Vitest (`tests/`)
 ```

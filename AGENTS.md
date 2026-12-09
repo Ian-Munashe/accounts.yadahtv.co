@@ -45,7 +45,7 @@ Do not turn this into an unrelated product. Prefer extending existing account/SS
 | Area | Choice |
 |------|--------|
 | Runtime / PM | Node.js + Yarn |
-| Framework | Next.js 16 (App Router), `output: "standalone"` |
+| Framework | Next.js 16 (App Router) |
 | UI | React 19, HeroUI v3 (`@heroui/react`, `@heroui/styles`), Tailwind CSS v4 |
 | Data | Axios, TanStack React Query, Zustand + immer |
 | Forms | Formik + Yup |
@@ -63,7 +63,7 @@ Path alias: `@/*` → `./src/*`.
 yarn install
 yarn dev         # http://localhost:3001
 yarn build       # next build --webpack
-yarn start       # standalone server on 3001
+yarn start       # next start on 3001
 yarn lint
 yarn test        # tests/ only
 ```
